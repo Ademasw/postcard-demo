@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Открытка первокурсника</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="postcard">
+    <div class="postcard-top">
+      <span class="stamp">ПОЧТА 1 КУРСА</span>
+      <span id="joke-counter" class="counter">Анекдот 1 из 10</span>
+    </div>
+
+    <!-- 👇 Поменяй прямо на мастер-классе -->
+    <header class="greeting">
+      <h1>Привет, первокурсник!</h1>
+      <p class="lead">Открытка, которая живёт на GitHub Pages.</p>
+    </header>
+    <!-- 👆 Конец блока для живого редактирования -->
+
+    <section class="joke-box" aria-live="polite">
+      <p id="joke-text" class="joke-text"></p>
+    </section>
+
+    <div class="actions">
+      <button id="next-btn" class="btn btn-primary" type="button">
+        Следующий анекдот
+      </button>
+      <button id="auto-btn" class="btn btn-secondary" type="button">
+        Получить автомат
+      </button>
+    </div>
+
+    <p id="auto-note" class="auto-note" hidden></p>
+
+    <footer class="postcard-footer">
+      Всего 3 файла: <code>index.html</code>, <code>style.css</code>, <code>script.js</code>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

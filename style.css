@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: grid;
+  place-items: center;
+  background-color: #dbeafe;
+  color: #18181b;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.5;
+}
+
+.postcard {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border: 2px solid #18181b;
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 6px 6px 0 #18181b;
+}
+
+.postcard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed #a1a1aa;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.85rem;
+}
+
+.stamp {
+  border: 2px solid #9f1239;
+  color: #9f1239;
+  padding: 3px 8px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transform: rotate(-2deg);
+}
+
+.counter {
+  color: #52525b;
+  font-weight: 700;
+}
+
+.greeting {
+  margin: 20px 0 18px;
+}
+
+.greeting h1 {
+  margin: 0 0 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 4vw, 2.35rem);
+  line-height: 1.15;
+  color: #18181b;
+}
+
+.lead {
+  margin: 0;
+  color: #52525b;
+  font-size: 1.02rem;
+}
+
+.joke-box {
+  background: #f1f5f9;
+  border: 2px solid #18181b;
+  border-radius: 8px;
+  padding: 20px;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+}
+
+.joke-text {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: #18181b;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  appearance: none;
+  border: 2px solid #18181b;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.14s ease, background-color 0.14s ease;
+}
+
+.btn-primary {
+  background: #18181b;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #27272a;
+}
+
+.btn-secondary {
+  background: #ffffff;
+  color: #18181b;
+}
+
+.btn-secondary:hover {
+  background: #f1f5f9;
+}
+
+.auto-note {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #fef3c7;
+  border: 1px solid #d97706;
+  color: #78350f;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.postcard-footer {
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px dashed #a1a1aa;
+  color: #52525b;
+  font-size: 0.85rem;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  background: #f1f5f9;
+  padding: 2px 5px;
+  border-radius: 4px;
+  color: #18181b;
+}
